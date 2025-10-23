@@ -31,5 +31,32 @@ O Portfólio é uma aplicação web estática desenvolvida puramente em HTML5 e 
 
 - Facilitar o contato e a avaliação por parte de recrutadores.
 
-- Centralizar a apresentação do conhecimento técnico (Tech Stack).
+- Centralizar a apresentação do conhecimento técnico.
+
+## Restrições (Limitações do Projeto)
+- Orçamentária: O orçamento é zero (foco em ferramentas e hospedagem gratuitas).
+
+- Prazo: O desenvolvimento deve ser concluído em até 4 semanas.
+
+- Escopo: Não incluirá back-end próprio.
+
+Marcos | Previsão
+-- | --
+Aprovação do TAP (Início) | [Data de hoje]
+Design e Estrutura de Pastas | [Em 3 dias]
+Desenvolvimento das seções 1 e 2| [Em 1 semana]
+Conclusão do desenvolvimento das seções | [Em 2 semanas]
+Integração dos 2 Projetos de Destaque | [Em 3 semanas]
+Testes de Responsividade| [Em 3.5 semanas]
+Entrega e Publicação Final| [Em 4 semanas]
+
+
+Risco | Probabilidade | Plano de Mitigação
+-- | -- | --
+Atraso nas entregas por sobrecarga de estudos | Alta | Quebrar tarefas em pequenos blocos diários e priorizar as seções essenciais.
+Dificuldade em alcançar a meta de responsividade total | Média | Utilizar media queries de forma sistemática e testar em vários breakpoints.
+Design final ficar pouco atrativo ou genérico | Média | Buscar inspiração em portfólios minimalistas e solicitar feedback de terceiros.
+
+
+
 
