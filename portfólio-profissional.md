@@ -64,6 +64,18 @@ Atraso nas entregas por sobrecarga de estudos | Alta | Quebrar tarefas em pequen
 Dificuldade em alcançar a meta de responsividade total | Média | Utilizar media queries de forma sistemática e testar em vários breakpoints.
 Design final ficar pouco atrativo ou genérico | Média | Buscar inspiração em portfólios minimalistas e solicitar feedback de terceiros.
 
+## Fluxo de Caixa
+ (de acordo com o valor/hora de um Desenvolvedor Jr.)
+
+Marcos do Projeto (4 Semanas) | Esforço Estimado (Horas) | Custo Calculado (R$ 18,18/h)
+-- | -- | --
+Planejamento/Design (Definição de estilo, estrutura de pastas e TAP) | 5 horas | R$ 90,90
+Codificação Core (Home, Sobre Mim e Habilidades) | 15 horas | R$ 272,70
+Seção Portfólio (Inclusão e detalhamento de 3 projetos) | 15 horas | R$ 272,70
+Refinamento/Responsividade (Ajustes de CSS e testes em diferentes telas) | 10 horas | R$ 181,80
+Finalização/Deploy (Revisão final, hospedagem e QA) | 5 horas | R$ 90,90
+TOTAL | 50 horas | R$ 909,00
+
 
 
 
