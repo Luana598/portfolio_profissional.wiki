@@ -54,7 +54,7 @@ Design e Estrutura de Pastas | [Em 3 dias]
 Desenvolvimento das seções 1 e 2| [Em 1 semana]
 Conclusão do desenvolvimento das seções | [Em 2 semanas]
 Integração dos 2 Projetos de Destaque | [Em 3 semanas]
-Testes de Responsividade| [Em 3.5 semanas]
+Testes de Responsividade| [Em 4 semanas]
 Entrega e Publicação Final| [Em 4 semanas]
 
 ## Riscos previstos
