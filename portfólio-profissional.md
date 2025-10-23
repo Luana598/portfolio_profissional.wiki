@@ -40,6 +40,13 @@ O Portfólio é uma aplicação web estática desenvolvida puramente em HTML5 e 
 
 - Escopo: Não incluirá back-end próprio.
 
+## Equipe do projeto
+Nome | Função/Responsabilidades | Autoridade
+-- | -- | --
+Luana M. Lopes Bomfim | Desenvolvedor (Front-end / Full Stack) | Total sobre a Codificação e Design
+Luana M. Lopes Bomfim | Gerente de Projeto (Planejamento e Controle) | Total sobre cronograma e priorização
+
+## Marcos do projeto
 Marcos | Previsão
 -- | --
 Aprovação do TAP (Início) | [Data de hoje]
@@ -50,7 +57,7 @@ Integração dos 2 Projetos de Destaque | [Em 3 semanas]
 Testes de Responsividade| [Em 3.5 semanas]
 Entrega e Publicação Final| [Em 4 semanas]
 
-
+## Riscos previstos
 Risco | Probabilidade | Plano de Mitigação
 -- | -- | --
 Atraso nas entregas por sobrecarga de estudos | Alta | Quebrar tarefas em pequenos blocos diários e priorizar as seções essenciais.
