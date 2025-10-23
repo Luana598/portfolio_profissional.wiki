@@ -13,7 +13,7 @@ A ausência de uma plataforma centralizada e online impede a demonstração efic
 Esse projeto fortalece a marca pessoal, aprimora o aprendizado em design e front-end e aumenta as chances de inserção no mercado de trabalho como desenvolvedor.
 
 ## Descrição do Projeto e Principais Requisitos
-O Portfólio é uma aplicação web estática desenvolvida puramente em HTML5 e CSS3, com JavaScript mínimo apenas para interações de interface (ex: menu hamburguer). O foco é ser uma demonstração clara das habilidades de front-end do desenvolvedor Full Stack.
+O Portfólio é uma aplicação web estática desenvolvida puramente em HTML5 e CSS3. O foco é ser uma demonstração clara das habilidades de front-end do desenvolvedor Full Stack.
 
 ## Requisitos Principais
 - Estrutura de código HTML limpa e semântica.
